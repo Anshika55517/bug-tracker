@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "1796124636163",
+      "name": "Anshika tyagi",
+      "email": "deepatyagi03530@gmail.com",
+      "password": "$2b$10$I4sIvUIjNIEnpgWgqmmGueNPQJwt.nOrgE8Fvd7fltueTxrnSgXnO"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1796124659734",
+      "title": "Bug error",
+      "description": "abc",
+      "createdBy": "Anshika tyagi",
+      "createdAt": "2026-12-01T11:30:59.734Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "1796125033737",
+      "projectId": "1796124659734",
+      "title": "anshika tyagi",
+      "description": "hiiii",
+      "priority": "High",
+      "status": "In Progress",
+      "assignee": "Anshika tyagi",
+      "createdBy": "Anshika tyagi",
+      "createdAt": "2026-12-01T11:37:13.737Z"
+    }
+  ],
+  "comments": []
+}
